@@ -1,0 +1,421 @@
+/* All Common CSS Start */
+*{
+    margin: 0;
+    padding: 0;
+    outline:0;
+}
+ul,ol{
+    list-style-type: none;
+}
+a,a:hover{
+display:inline-block;
+text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height:0.8;
+      font-family: "Poppins", sans-serif;
+
+}
+img{
+    width:100%;
+}
+:root {
+  --color-primary: #0052ff;
+  --color-secondary: #ffc702;
+  --color-red-49: #e11a21;
+  --color-text: #333;
+  --color-blue-25: #00197e;
+  --color-blue-32: #0a2a99;
+  --color-azure-69: #2f6eff;
+  --color-white: #fff;
+  --font-poppins: "poppins", sans-serif;
+  --font-Inter: "Inter", Sans-Serif;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  padding: 14px 32px;
+  border-radius: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all linear 0.4s;
+}
+.btn-primary {
+  background: var(--color-secondary);
+}
+.btn-primary:hover {
+  background: var(--color-secondary);
+  background: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow:
+    0px,
+    5px,
+    15px (rgba(255, 215, 0, 0.4));
+  color: var(--color-white);
+}
+.btn-secondary {
+  background: var(--color-azure-69);
+  color: var(--color-white);
+}
+.btn-secondary:hover {
+  background: var(--color-secondary);
+  background: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow:
+    0px,
+    5px,
+    15px (rgba(255, 215, 0, 0.4));
+  color: var(--color-white);
+}
+/* All common CSS End */
+
+/* Header Part Start */
+header{
+    
+    background:#2F6EFF;
+    color:white;
+    align-items: center;
+}
+header h5{
+    font-size: 16px;
+}
+.gap{
+    gap:30px;
+}
+.twitter{
+    padding:15px 10px;
+    background-color:#2CA5DA;
+}
+
+.in{
+    padding:15px 10px;
+    background-color:#0073B1;
+}
+
+.pin{
+    padding:15px 10px;
+    background-color:red;
+}
+
+.fb{
+    padding:15px 10px;
+    background-color:#0073B1;
+}
+.nav-link{
+    color:var(--color-blue-25);
+    font-size: 16px;
+    font-weight: 400;
+      font-family: "Poppins", sans-serif;
+
+}
+.nav-link:hover{
+    color:var(--color-secondary);
+}
+/* Header Part Start */
+
+
+
+/* Banner Part Start */
+
+.bannerText h4 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+  color: var(--color-secondary);
+}
+.bannerText h1 {
+  width: 640px;
+  font-size: 64px;
+  line-height: 72px;
+  font-weight: 700;
+  color: white;
+}
+.bannerText h1 span {
+  color: var(--color-secondary);
+}
+.bannerText p {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 400;
+  width: 509px;
+  color: white;
+  padding: 20px 0;
+}
+.bannerPart{
+    background:url(../images/banner.png);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    
+}
+/* Banner Part End */
+
+
+
+
+/* Box Part Start */
+
+#boxPart {
+  margin-top: -40px;
+}
+.box {
+  
+  background: var(--color-white);
+  padding: 30px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+.boxContent {
+  display: flex;
+  justify-content: space-between;
+}
+.boxIn {
+  display: flex;
+  gap: 20px;
+}
+/* Box Part End */
+
+
+
+
+
+
+/* About Part Start */
+#aboutPart {
+  padding: 100px 0;
+}
+.aboutContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+#aboutPart h4 {
+  font-size: 16px;
+  color: var(--color-primary);
+  font-weight: 200;
+}
+
+#aboutPart h2 {
+  font-size: 44px;
+  line-height: 56px;
+  font-weight: 700;
+  width: 590px;
+  color: var(--color-blue-25);
+}
+
+#aboutPart p {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 300;
+  width: 535px;
+  height: 72px;
+  padding: 20px 0;
+  color: var(--color-text);
+}
+#aboutPart ul {
+  padding: 30px 0;
+}
+#aboutPart ul li {
+  line-height: 30px;
+  color: var(--color-text);
+}
+.bottom {
+  display: flex;
+  gap: 60px;
+  padding: 40px 0;
+}
+#aboutPart .bottom img{
+    width:auto;
+}
+/* About Part End */
+
+
+
+
+
+/* Contact Part Start */
+#contactPart{
+    padding:50px 0;
+    background: url(../images/bubble.png);
+     background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+}
+
+#contactPart button{
+  margin-top: -55px;
+}
+.img{
+  width:350px;
+  background: url(../images/mop.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height:250px;
+  border-radius: 10px;
+}
+
+.info{
+  width:300px;
+  height:200px;
+  background-color:#0a2a99;
+  margin-top: -40px;
+  position: relative;
+  border-radius: 10px;
+}
+.info .gol{
+  position: absolute;
+  top:-70px;
+  padding:20px;
+}
+.infoin{
+  padding:20px;
+  color:white;
+}
+.infoin h4{
+padding:20px 0;
+}
+.infoin span{
+  padding:10px;
+  line-height: 30px;
+}
+.hello{
+  color:white;
+  margin-top:-540px;
+}
+input::placeholder{
+  text-indent:5px;
+}
+/* Contact Part Start */
+
+
+
+
+
+/* step part start */
+#step{
+  padding:100px 0;
+  
+}
+.stepHeader{
+  text-align: center;
+  padding:50px 0;
+  background: url(../back.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.stepHeader h2{
+font-size: 44px;;
+color:#00197e;
+padding:10px 0;
+}
+
+
+.stepHeader p{
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;;
+width:550px;
+margin:0 auto;
+color:#333;
+}
+
+
+.si{
+  width:200px;
+  height:90px;
+  text-align: center;
+  margin: auto;
+  margin-bottom: 50px;
+  cursor:pointer;
+  z-index: -1;
+}
+.boxOne{
+  
+  text-align: center;
+ 
+
+}
+.boxOne h5{
+font-size: 24px;
+font-weight: 400px;
+font-weight: 32px;
+}
+
+.boxOne p{
+width:290px;
+height:48px;
+font-size: 16px;
+font-weight: 400;
+margin: auto;
+padding:10px 0;
+color:#333;
+line-height: 24px;
+}
+
+.boxOne .line{
+width:50px;
+height:4px;
+background:#ffc702;
+display: inline-block;
+}
+.dag{
+    left:200px;
+    top:270px;
+    z-index: -1;
+}
+.daga{
+    left:600px;
+}
+/* Step Part Start */
+
+
+       
+
+/* Header Part Start */
+/* Header Part Start */
+
+
+
+
+/* Header Part Start */
+/* Header Part Start */
+
+
+
+
+/* Header Part Start */
+/* Header Part Start */
+
+
+
+
+/* Header Part Start */
+/* Header Part Start */
+
+
+
+
+/* Header Part Start */
+/* Header Part Start */
+
+
+
+
+/* Header Part Start */
+/* Header Part Start */
+
+
+
+
+/* Header Part Start */
+/* Header Part Start */
+

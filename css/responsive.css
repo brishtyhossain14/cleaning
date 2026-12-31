@@ -1,0 +1,248 @@
+@media (max-width: 575px) {
+ header .row{
+    text-align: center;
+    gap:10px;
+ }
+  header .row .social{
+    margin-left:50px;
+
+ }
+ .bannerText {
+    padding:50px 0;
+ }
+  .bannerText h1{
+    font-size: 30px;
+    width: 100%;
+  }
+  .dag,.daga{
+    display: none;
+  }
+  #boxPart .box{
+  margin-top: 15px;
+  }
+  .boxa{
+    margin-left: 70px;
+    margin-top:20px ;
+  }
+  #aboutPart img{
+width: 100%;
+  }
+
+.bannerText p {
+  width: 100%;
+}
+
+.stepHeader p {
+  width: 100%;
+}
+
+.boxOne p {
+  width: 100%;
+}
+#aboutPart h2 {
+    width: 100%;
+}
+}
+
+/* 576px - 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+ .dag,.daga{
+    display: none;
+  }
+   header .row{
+    text-align: center;
+    gap:10px;
+ }
+  header .row .social{
+    margin-left:50px;
+
+ }
+  
+  .boxa .img{
+width:100%;
+  }
+.maj{
+  justify-content: center;
+}
+  .boxa{
+    margin-right: 10px;
+    margin-top: 30px;
+  }
+  .info{
+    width:100%;
+  }
+.maj:last-child{
+  width:100%;
+}
+  .bannerText h1{
+    font-size: 30px;
+    width: 100%;
+  }
+  .dag,.daga{
+    display: none;
+  }
+  #boxPart .box{
+  margin-top: 15px;
+  }
+  
+  #aboutPart img{
+width: 100%;
+  }
+
+.bannerText p {
+  width: 100%;
+}
+
+.stepHeader p {
+  width: 100%;
+}
+
+.boxOne p {
+  width: 100%;
+}
+#aboutPart h2 {
+    width: 100%;
+}
+.boxOne{
+    
+    margin: auto;
+}
+}
+
+
+/* 768px - 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+.dag,.daga{
+    display: none;
+  }
+   header .row{
+    text-align: center;
+    gap:10px;
+ }
+  header .row .social{
+    margin-left:50px;
+
+ }
+  
+  .boxa .img{
+width:100%;
+  }
+.maj{
+  justify-content: center;
+}
+  .boxa{
+    margin-right: 10px;
+    margin-top: 30px;
+  }
+  .info{
+    width:100%;
+  }
+.maj:last-child{
+  width:100%;
+}
+  .bannerText h1{
+    font-size: 30px;
+    width: 100%;
+  }
+  .dag,.daga{
+    display: none;
+  }
+  #boxPart .box{
+  margin-top: 15px;
+  }
+  
+  #aboutPart img{
+width: 100%;
+  }
+
+.bannerText p {
+  width: 100%;
+}
+
+.stepHeader p {
+  width: 100%;
+}
+
+.boxOne p {
+  width: 100%;
+}
+#aboutPart h2 {
+    width: 100%;
+}
+.boxOne{
+    
+    margin: auto;
+}
+}
+
+
+/* 992px - 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+.dag,.daga{
+    display: none;
+  }
+ 
+  .boxa .img{
+width:100%;
+  }
+.maj{
+  justify-content: center;
+}
+  .boxa{
+    margin-right: 10px;
+    margin-top: 30px;
+  }
+  .info{
+    width:100%;
+  }
+.maj:last-child{
+  width:100%;
+}
+  .bannerText h1{
+    font-size: 30px;
+    width: 100%;
+  }
+  .dag,.daga{
+    display: none;
+  }
+  #boxPart .box{
+  margin-top: 15px;
+  }
+  
+  #aboutPart img{
+width: 100%;
+  }
+
+.bannerText p {
+  width: 100%;
+}
+
+.stepHeader p {
+  width: 100%;
+}
+
+.boxOne p {
+  width: 100%;
+}
+#aboutPart h2,#aboutPart p {
+    width: 100%;
+}
+#contactPart button{
+  margin-top:-55px;
+}
+#aboutPart button{
+  width:230px;
+}
+}
+
+
+/* 1200px - 1399px */
+@media (min-width: 1200px) and (max-width: 1399px) {
+
+}
+
+
+/* 1400px এর উপরে */
+@media (min-width: 1400px) {
+
+}
